@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:next-intl.dev)",
+      "WebFetch(domain:authjs.dev)",
+      "WebFetch(domain:mongoosejs.com)",
+      "WebFetch(domain:medium.com)",
+      "WebFetch(domain:codevoweb.com)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npm install mongoose next-intl next-auth@beta bcryptjs)",
+      "Bash(npm install -D @types/bcryptjs)",
+      "Bash(npm uninstall @types/bcryptjs)",
+      "Bash(npx next build)"
+    ]
+  }
+}

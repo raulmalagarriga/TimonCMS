@@ -1,0 +1,28 @@
+{
+  "common": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "services": "Servicios",
+    "catalog": "Catálogo",
+    "careers": "Empleos",
+    "contact": "Contacto",
+    "language": "Idioma",
+    "loading": "Cargando...",
+    "error": "Algo salió mal",
+    "admin": "Panel Admin"
+  },
+  "auth": {
+    "login": "Iniciar sesión",
+    "logout": "Cerrar sesión",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "loginError": "Credenciales inválidas"
+  },
+  "home": {
+    "welcome": "Bienvenido a Timon",
+    "description": "Tu sitio web empresarial, gestionado con facilidad."
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados"
+  }
+}

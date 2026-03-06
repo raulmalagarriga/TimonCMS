@@ -1,0 +1,28 @@
+{
+  "common": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "catalog": "Catalog",
+    "careers": "Careers",
+    "contact": "Contact",
+    "language": "Language",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "admin": "Admin Panel"
+  },
+  "auth": {
+    "login": "Log in",
+    "logout": "Log out",
+    "email": "Email",
+    "password": "Password",
+    "loginError": "Invalid credentials"
+  },
+  "home": {
+    "welcome": "Welcome to Timon",
+    "description": "Your business website, managed with ease."
+  },
+  "footer": {
+    "rights": "All rights reserved"
+  }
+}
