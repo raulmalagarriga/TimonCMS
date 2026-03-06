@@ -23,6 +23,8 @@
     "description": "Tu sitio web empresarial, gestionado con facilidad."
   },
   "footer": {
-    "rights": "Todos los derechos reservados"
+    "rights": "Todos los derechos reservados",
+    "contact": "Contacto",
+    "followUs": "Síguenos"
   }
 }

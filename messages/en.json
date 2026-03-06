@@ -23,6 +23,8 @@
     "description": "Your business website, managed with ease."
   },
   "footer": {
-    "rights": "All rights reserved"
+    "rights": "All rights reserved",
+    "contact": "Contact",
+    "followUs": "Follow Us"
   }
 }
